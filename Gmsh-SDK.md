@@ -24,6 +24,7 @@ for(unsigned int i = 0; i < eleTypes.size(); i++){
   * Exemple: to get the properties of a T3 element:
 ```C++
 int eleType = 2;
+std::string name; int dim, order, numNodes; std::vector<double> paramCoord;
 gmsh::model::mesh::getElementProperties(eleType, name, dim, order, numNodes, paramCoord);
 ```
 
