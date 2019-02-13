@@ -1,5 +1,6 @@
 ### Elements variables
 * `eleTypes`: type of an element, e.g. for a T3 `eleTypes` equals `2`
+* `name`: name of an element, e.g. for a T3 `name` equals `Triangle 3`
 * `dim`: dimension of an element, e.g. for a T3 `dim` equals `2`
 * `order`: order of an element, e.g. for a T3 `order` equals `1`
 * `tag`: tag of an element; tags are used to distinguish elements that have the same dimension `dim`. `tag` goes from `0`, `1`, ...
