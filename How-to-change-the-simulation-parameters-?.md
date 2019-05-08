@@ -19,6 +19,7 @@ strong
 0.0000001
 0.001
 shallow
+1,0,0,0,0
 LF
 9.81
 sourceShallowCstGradCstFrict
@@ -74,6 +75,10 @@ Problem type. Three options are available (this fixes the physical flux used):
 * constant velocity transport equation (`transport`);
 * (non-linear) shallow water equations (`shallow`);
 * linearized shallow water equations (`shallowLin`).
+
+### Writer
+`1,0,0,0,0`  
+Those values describe what will be written in the `results.msh` file, by putting one at each data you want to write. The available writeable data for each problem type can be found in `writer/writer.hpp`
 
 ### Numerical flux
 `LF`  
