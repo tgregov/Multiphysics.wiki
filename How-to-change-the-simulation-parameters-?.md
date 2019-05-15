@@ -101,7 +101,7 @@ Type of source terms and associated parameters. Possibilities:
 * `no`: no source term, no associated parameters (do not put a new line after)
 * `sourceShallowCstGradCstFrict` (only for (non-linear) shallow waters): constant bathymetric gradient, and friction with constant coefficient, with the following parameters:
   * density *ρ* (e.g. `1000` [kg/m<sup>3</sup>]);
-  * (constant) Coriolis frequency *f* (e.g. `0.0001` [-]);
+  * (constant) Coriolis frequency *f* (e.g. `0.0001` [s^-1]);
   * bathymetric gradient *∂h/∂x* (e.g. `1.0` [-]);
   * bathymetric gradient *∂h/∂y* (e.g. `0.0` [-]);
   * parameter *γ* of a friction law **τ**=γ**v** (e.g. `2` [kg/m<sup>2</sup>/s]).
@@ -112,7 +112,7 @@ Type of source terms and associated parameters. Possibilities:
   * bathymetric gradient *∂h/∂y* (e.g. `0.0` [-]);
   * parameter *γ* of a friction law **τ**=γ|**v**|**v** (e.g. `2` [kg/m<sup>2</sup>/s]).
 * `sourceShallowLinCst` (only for linearized shallow waters): no bathymetric gradient nor friction, with the following coefficients:
-  * (constant) Coriolis frequency *f* (e.g. `0.0001` [-]);
+  * (constant) Coriolis frequency *f* (e.g. `0.0001` [s^-1]);
 
 ### Boundary
 `BC_Left`  
