@@ -1,4 +1,7 @@
 # Wiki of the project
+## Organization of the repository
+### [Organization](https://github.com/tgregov/Multiphysics/wiki/Structure-of-the-repository)
+
 ## Documentation
 This part contains documentation to use the code.
 
