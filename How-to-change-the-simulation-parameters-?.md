@@ -1,9 +1,10 @@
 ## Structure
 To run the code, two parameters have to be introduced:
 * a `.msh` path, that contains the address of the mesh;
-* a `.dat` path, that contains the address of the parameters of the simulation.  
+* a `.dat` path, that contains the address of the parameters of the simulation;
+* a `.msh` path, that will be the location of the results mesh file.
 
-For example, `./main.exe myMesh.msh param.dat` could be a correct usage.
+For example, `./main.exe myMesh.msh param.dat results.msh` could be a correct usage.
 
 ## Mesh file 
 The mesh file can be generated using [Gmsh](http://gmsh.info). One can then create a `.geo` file that will contain the geometry information. This can be done either through the graphic interface, or using Gmsh's scripting language (i.e. through code lines). Then, the `.msh` file can be generated. It is that file that should be put as the first parameter of the executable program.
